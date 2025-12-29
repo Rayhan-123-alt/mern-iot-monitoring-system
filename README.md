@@ -163,5 +163,3 @@ I build full-stack applications with a focus on scalable, maintainable architect
 This project is licensed under the MIT License — see the LICENSE file for details.
 
 ---
-
-If you'd like, I can also add a small `.env.example`, update npm scripts for clarity, or add a short demo GIF and CI workflow. Would you like me to do any of those next?
